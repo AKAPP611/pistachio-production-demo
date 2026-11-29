@@ -1,12 +1,12 @@
-# Backup Report - 2026-11-28
+# Backup Report - 2026-11-29
 
 ## Summary
 
-- **Backup ID:** 20261128_100648
+- **Backup ID:** 20261129_100727
 - **Type:** incremental
 - **Status:** ✅ Successful
 - **Size:** 48K
-- **Duration:** 1795860409 seconds
+- **Duration:** 1795946848 seconds
 
 ## Statistics
 
@@ -17,12 +17,12 @@
 
 ## Files Backed Up
 
-- data/productions.json
 - data/materials.json
+- data/productions.json
 
 ## Next Steps
 
-- Backup stored in: `backups/20261128_100648/`
+- Backup stored in: `backups/20261129_100727/`
 - Retention: 30 days
-- Next scheduled backup: 2026-11-29 02:00 UTC
+- Next scheduled backup: 2026-11-30 02:00 UTC
 
