@@ -1,0 +1,19 @@
+{
+  "backupDate": "2026-12-12T16:45:56Z",
+  "backupType": "incremental",
+  "version": "2.0.0",
+  "git": {
+    "commit": "ec558a66756367eb8a89cd39c6370bc4615b3891",
+    "branch": "main",
+    "author": "GitHub Action <action@github.com>",
+    "date": "2026-12-11 17:56:01 +0000"
+  },
+  "statistics": {
+    "productionsCount": 7,
+    "materialsCount": 24,
+    "totalFiles": 2
+  },
+  "files": [
+    "data/productions.json","data/materials.json"
+  ]
+}
